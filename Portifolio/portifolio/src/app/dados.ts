@@ -127,5 +127,5 @@ export const CONHECIMENTOS: Grupo[] = [
   { nome: t('Dados', 'Data'), itens: [sk('MongoDB', 'mongodb'), sk('PostgreSQL', 'postgres'), sk('MySQL', 'mysql'), sk('Redis', 'redis'), si('Pandas', 'pandas/ffffff')] },
   { nome: t('Processos', 'Processes'), itens: [si('Camunda', 'camunda'), tx('BPMN'), tx('DMN')] },
   { nome: t('IA', 'AI'), itens: [lb('OpenAI', 'openai.svg', true), lb('Gemini', 'gemini-color.svg'), lb('Claude', 'claude-color.svg'), si('LangChain', 'langchain/ffffff'), sk('OpenCV', 'opencv'), si('YOLO', 'ultralytics/ffffff')] },
-  { nome: t('APIs e ferramentas', 'APIs and tools'), itens: [si('Login com Google', 'google'), tx('reCAPTCHA'), si('Cloudflare R2', 'cloudflare'), si('Resend', 'resend/ffffff'), sk('Git', 'git'), si('GitHub Actions', 'githubactions'), sk('Docker', 'docker'), sk('Postman', 'postman'), sk('Maven', 'maven')] },
+  { nome: t('APIs e ferramentas', 'APIs and tools'), itens: [si('Login com Google', 'google'), si('Google Calendar', 'googlecalendar'), si('Google Classroom', 'googleclassroom'), si('Google Maps', 'googlemaps'), tx('reCAPTCHA'), si('Cloudflare R2', 'cloudflare'), si('Resend', 'resend/ffffff'), sk('Git', 'git'), si('GitHub Actions', 'githubactions'), sk('Docker', 'docker'), sk('Postman', 'postman'), sk('Maven', 'maven')] },
 ];
