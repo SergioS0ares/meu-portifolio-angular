@@ -92,7 +92,7 @@ export interface ProjetoFac { img: string; nome: Txt; txt: Txt; tags: string; qu
 export const PROJETOS_FAC: ProjetoFac[] = [
   { img: 'dev-elha.svg', nome: t('Dev-Elha'), quando: t('1º projeto · 2022', 'first project · 2022'), tags: 'Java', repo: 'SergioS0ares/Dev-Elha',
     txt: t('Jogo da velha em Java, feito com matrizes.', 'Tic-tac-toe in Java, built with matrices.') },
-  { img: 'locagym.webp', nome: t('LocaGym'), quando: t('PI · 2022', 'capstone · 2022'), pi: true, tags: 'Java · Swing', repo: 'KaykySG/O-Aedes-E-Jeep',
+  { img: 'locagym.webp', nome: t('LocaGym'), quando: t('PI · 2022', 'capstone · 2022'), pi: true, tags: 'Java · Swing',
     txt: t('Locadora de carros para desktop: marcas, modelos, categorias e acessórios, com foto de cada carro.', 'Desktop car rental: brands, models, categories and accessories, with a photo of each car.') },
   { img: 'avl.svg', nome: t('Dicionário AVL', 'AVL dictionary'), quando: t('aula · 2023', 'class · 2023'), tags: 'Java', repo: 'SergioS0ares/AsArveresSomosNozes',
     txt: t('Árvore AVL aplicada a um dicionário, em estruturas de dados.', 'An AVL tree applied to a dictionary, for data structures class.') },
