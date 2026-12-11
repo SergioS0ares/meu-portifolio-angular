@@ -1,59 +1,28 @@
-# Portifolio
+# Portfólio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.1.
+Portfólio do Sérgio Soares, feito em Angular 22. Página única, em português e inglês.
 
-## Development server
+No ar: https://sergios0ares.github.io/meu-portifolio-angular/
 
-To start a local development server, run:
+## Rodar localmente
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Precisa do Node 24.15 ou mais novo.
 
 ```bash
-ng generate component component-name
+npm install
+npx ng serve
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Onde mexer
+
+- Textos, experiência, projetos e conhecimentos: `src/app/dados.ts`
+- Capas dos projetos: `public/projetos/` (640x360)
+- Cores: variáveis no topo de `src/styles.scss`
+
+## Publicar
 
 ```bash
-ng generate --help
+npx ng build --base-href /meu-portifolio-angular/ --output-path dist-pages
 ```
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+O conteúdo de `dist-pages/browser` vai para a raiz da branch `gh-pages`.

@@ -1,86 +1,30 @@
-# 🚀 Meu Portfólio Angular
+# Portfólio
 
-Este é um projeto prático de portfólio desenvolvido com **Angular**, com o objetivo de aplicar na prática os principais conceitos aprendidos durante os estudos no repositório [Aprendizado-Angular](https://github.com/SergioS0ares/Aprendizado-angular).
+Portfólio do Sérgio Soares, feito em Angular 22. Página única, em português e inglês, com experiência, projetos (com capa de cada um), projetos da faculdade e conhecimentos.
 
-> 📡 Acesse online: [Clique aqui para ver o portfólio publicado](https://sergios0ares.github.io/meu-portifolio-angular/browser)
+No ar: https://sergios0ares.github.io/meu-portifolio-angular/
 
----
+## Rodar localmente
 
-## 📂 Estrutura
-
-Este projeto foi construído com os seguintes recursos do Angular:
-
-- Componentização (modularização por seção)
-- Estilização com SCSS customizado
-- Interfaces e Enum para tipagem segura
-- Organização em módulos por domínio (`header`, `projects`, `knowledge`, etc.)
-- Testes unitários iniciais com Jasmine/Karma
-- Deploy automático com GitHub Pages
-
----
-
-## 💡 Objetivo
-
-Criar um portfólio interativo e de fácil manutenção que demonstre conhecimento técnico, organização de código e boas práticas com Angular moderno.
-
----
-
-## 🚀 Como rodar localmente
+Precisa do Node 24.15 ou mais novo.
 
 ```bash
-git clone https://github.com/SergioS0ares/meu-portifolio-angular.git
-cd meu-portifolio-angular/Portifolio/portifolio
+cd Portifolio/portifolio
 npm install
-ng serve
+npx ng serve
 ```
 
-Abra no navegador: [http://localhost:4200](http://localhost:4200)
+## Onde mexer
 
----
+- Textos, experiência, projetos e conhecimentos: `Portifolio/portifolio/src/app/dados.ts`
+- Capas dos projetos: `Portifolio/portifolio/public/projetos/` (640x360)
+- Cores: variáveis no topo de `Portifolio/portifolio/src/styles.scss`
 
-## 📦 Deploy com GitHub Pages
-
-Este projeto utiliza a biblioteca `angular-cli-ghpages` para publicação contínua. Veja abaixo o passo a passo:
-
-### 1. Instalar o pacote de deploy
+## Publicar
 
 ```bash
-ng add angular-cli-ghpages
+cd Portifolio/portifolio
+npx ng build --base-href /meu-portifolio-angular/ --output-path dist-pages
 ```
 
-### 2. Realizar o build de produção e deploy
-
-```bash
-ng deploy --base-href=/meu-portifolio-angular/browser/
-```
-
-> O valor de `--base-href` deve seguir o formato `/nome-do-repo/browser/` se você estiver hospedando direto em GitHub Pages.
-
-### 3. Acessar o link publicado
-
-Se tudo estiver certo, acesse:
-
-```
-https://seu-usuario.github.io/seu-repositorio/browser/
-```
-
-No caso deste projeto:
-
-👉 [https://sergios0ares.github.io/meu-portifolio-angular/browser](https://sergios0ares.github.io/meu-portifolio-angular/browser)
-
----
-
-## 💠 Atualizações futuras
-
-Sempre que atualizar o código e quiser atualizar a versão online:
-
-```bash
-ng deploy --base-href=/meu-portifolio-angular/browser/
-```
-
----
-
-## 📜 Licença
-
-Distribuído sob a licença MIT. Veja `LICENSE` para mais detalhes.
-
+O conteúdo de `dist-pages/browser` vai para a raiz da branch `gh-pages`, que é a fonte do GitHub Pages.

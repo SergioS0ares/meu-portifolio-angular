@@ -1,1 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  /* cores tiradas do avatar */
+  --primary: #d61f41;
+  --primary-010: #a8162f;
+  --rosa: #ff5a75;
+  --ouro: #f2b632;
+  --laranja: #b8401c;
+  --noite: #2a1028;
+  --secondary: #fdf7f5;
+  --secondary-010: #f3dde2;
+  --tertiary: #0c0509;
+  --tertiary-010: #1d0f17;
+  --white: #fdf7f5;
+  --black: #1c0f17;
+  --black-010: #2c1822;
+  --grey: #c4b0b6;
+  --fonte: Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--black); color: var(--grey); font: 16px/1.5 var(--fonte); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { color: var(--white); line-height: 1.25; }
+a { color: var(--white); text-decoration: none; }
+p { color: var(--grey); }
+:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
